@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fusion Song</title>
+<meta name="description" content="Listen to Fusion Song online or download the MP3.">
+<meta property="og:title" content="Fusion Song">
+<meta property="og:description" content="Listen online or download the MP3.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 20px;
+    background: #10142A;
+    color: #F3EFE7;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { width: 100%; max-width: 32rem; }
+  h1 { margin: 0 0 0.6rem; font-family: Georgia, "Times New Roman", serif; font-size: 2.6rem; line-height: 1.05; }
+  p { margin: 0 0 1.75rem; color: #A3ABCF; font-size: 1.0625rem; line-height: 1.5; }
+  audio { display: block; width: 100%; margin-bottom: 1.75rem; }
+  .btn {
+    display: inline-block;
+    padding: 0.95rem 1.5rem;
+    border-radius: 999px;
+    background: #F3EFE7;
+    color: #10142A;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+  }
+  .note { margin: 1.75rem 0 0; font-size: 0.9375rem; }
+  .note a { color: #3DD6C3; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Fusion Song</h1>
+  <p>Press play to listen, or download the MP3 to keep on your phone.</p>
+
+  <audio controls preload="metadata" src="fusionsong_mp3.mp3">
+    Your browser can’t play audio here. Use the download button instead.
+  </audio>
+
+  <a class="btn" href="fusionsong_mp3.mp3" download="Fusion Song.mp3">Download MP3 (23.8 MB)</a>
+
+  <p class="note">Player not working? <a href="fusionsong_mp3.mp3">Open the song directly</a>.</p>
+</main>
+</body>
+</html>
